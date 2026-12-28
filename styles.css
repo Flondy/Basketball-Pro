@@ -12,3 +12,17 @@
 @media(max-width:760px){.wrap{width:min(var(--max),calc(100% - 28px))}.nav{min-height:67px;gap:8px}.brand{font-size:.95rem}.brand img{width:35px;height:35px}.nav-links{display:none}.nav-actions .btn{padding:8px 12px;min-height:37px;font-size:.74rem}.lang-switch{padding:7px 9px}.hero{padding:44px 0 62px}.hero-grid{grid-template-columns:1fr}.headline{font-size:clamp(3.1rem,12vw,5.8rem)}.hero-desc{font-size:1rem}.visual{width:min(100%,520px);margin:14px auto 0}.visual-floating{left:0}.section{padding:48px 0}.features{grid-template-columns:repeat(2,minmax(0,1fr))}.spotlight{grid-template-columns:1fr}.spotlight-text{padding:26px}.spotlight img{min-height:0;max-height:390px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cta-panel{padding:26px;display:block}.cta-panel .btn{margin-top:20px}.privacy-card{padding:20px}.feature-strip .wrap{gap:15px}.fcard{padding:19px}}
 @media(max-width:410px){.nav-actions .btn{display:none}.features{grid-template-columns:1fr}.micro-stats{gap:10px}.hero-cta{flex-direction:column}.hero-cta a{width:100%}.gallery-grid{gap:10px}.shot-copy{padding:11px 9px}.shot-copy h3{font-size:.85rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.wrap{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.wrap .wrap{width:auto!important}
+}
+@media (min-width:1700px){.wrap{zoom:1.12}.wrap .wrap{zoom:1}}
+@media (min-width:1880px){.wrap{zoom:1.2}.wrap .wrap{zoom:1}}
+@media (min-width:2300px){.wrap{zoom:1.42}.wrap .wrap{zoom:1}}
+@media (min-width:2540px){.wrap{zoom:1.56}.wrap .wrap{zoom:1}}
+@media (min-width:3400px){.wrap{zoom:2.05}.wrap .wrap{zoom:1}}
+/* <<< Volle Breite */
